@@ -1,0 +1,12 @@
+{
+  "include": ["."],
+  "exclude": ["**/node_modules", "**/__pycache__"],
+  "venvPath": "e:\\Varun Punzuri\\FMS Solutions\\FMS-RTCMS\\New folder",
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "pythonVersion": "3.12",
+      "extraPaths": ["backend"]
+    }
+  ]
+}
